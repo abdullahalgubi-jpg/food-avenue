@@ -1,0 +1,141 @@
+:root {
+    color-scheme: light;
+    font: 100%/1.5 system-ui, sans-serif;
+    color: #171717;
+    background: #f7f7f7;
+}
+
+body {
+    margin: 0;
+}
+
+.ordering-page {
+    box-sizing: border-box;
+    width: min(75rem, 100%);
+    margin: 0 auto;
+    padding: clamp(1rem, 3vw, 2rem);
+}
+
+.ordering-page h1 {
+    margin: 1rem 0;
+}
+
+.ordering-page h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+}
+
+.ordering-page a {
+    color: #9a3b09;
+}
+
+.ordering-panel {
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    background: #fff;
+}
+
+.ordering-panel p {
+    margin: 0.5rem 0;
+}
+
+.ordering-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.ordering-message,
+.ordering-error {
+    margin: 0 0 1rem;
+    padding: 0.7rem 1rem;
+    border: 1px solid;
+    border-radius: 0.35rem;
+}
+
+.ordering-message {
+    color: #15582a;
+    border-color: #8bc39a;
+    background: #eef9f0;
+}
+
+.ordering-error {
+    color: #8d2525;
+    border-color: #e6a4a4;
+    background: #fff0f0;
+}
+
+.ordering-page input,
+.ordering-page select,
+.ordering-page textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 0.4rem 0.5rem;
+    border: 1px solid #999;
+    border-radius: 0.3rem;
+    color: inherit;
+    background: #fff;
+    font: inherit;
+}
+
+.ordering-page input[type="number"] {
+    width: 5rem;
+}
+
+.ordering-page textarea {
+    width: min(100%, 28rem);
+}
+
+.ordering-page .ordering-button,
+.ordering-page .ordering-button-secondary {
+    display: inline-block;
+    border: 1px solid #e87900;
+    border-radius: 0.3rem;
+    padding: 0.4rem 0.8rem;
+    color: #171717;
+    background: #ff9800;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.ordering-page .ordering-button-secondary {
+    color: #9a3b09;
+    background: #fff;
+}
+
+.ordering-page :focus-visible {
+    outline: 2px solid #603100;
+    outline-offset: 2px;
+}
+
+.ordering-table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.ordering-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ordering-page th,
+.ordering-page td {
+    padding: 0.6rem;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.ordering-page thead {
+    background: #f1f1f1;
+}
+
+.ordering-page td ul {
+    margin: 0;
+    padding-left: 1rem;
+}
